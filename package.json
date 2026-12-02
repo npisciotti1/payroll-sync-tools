@@ -1,0 +1,36 @@
+{
+  "name": "payroll-sync-tools",
+  "version": "0.0.1",
+  "description": "A reusable TypeScript engine for resumable, idempotent syncing against accounting & payroll APIs — handles token refresh, rate limiting, and reconciliation so each new provider only needs a thin adapter.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "quickbooks",
+    "xero",
+    "gusto",
+    "accounting",
+    "payroll",
+    "integration",
+    "sync",
+    "typescript"
+  ],
+  "author": "Nikko Pisciotti",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
