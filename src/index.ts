@@ -15,6 +15,6 @@
  * (the `Adapter` interface, the engine, the QuickBooks adapter) will
  * get added here as we build them.
  */
+export { QuickbooksAdapter } from './adapters/quickbooks-adapter';
 export const VERSION = "0.0.1";
-export { AuthProvider, ReauthorizationRequiredError } from "./core/auth";
-export { StoredTokens, TokenStore, TokenRefresher, InMemoryTokenStore, TokenNotFoundError } from "./core/token-store";
+
